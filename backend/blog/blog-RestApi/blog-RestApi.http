@@ -1,0 +1,6 @@
+@blog_RestApi_HostAddress = http://localhost:5268
+
+GET {{blog_RestApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
